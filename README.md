@@ -21,3 +21,10 @@ Front-end desenvolvido em Angular para o desafio técnico da **Outsera**, que ex
 
 ```bash
 npm install -g @angular/cli
+
+### Instalar dependências
+npm install
+
+### Rodar o servidor de desenvolvimento
+ng serve
+
