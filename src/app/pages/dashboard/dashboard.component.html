@@ -1,0 +1,34 @@
+<!-- src/app/pages/dashboard/dashboard.component.html -->
+<section class="dashboard-grid">
+    <div class="card">
+      <h3>Produtores com maior intervalo</h3>
+      <ul *ngIf="maxIntervals.length">
+        <li *ngFor="let p of maxIntervals">
+          {{ p.producer }} – Intervalo: {{ p.interval }} ({{ p.previousWin }} → {{ p.followingWin }})
+        </li>
+      </ul>
+    </div>
+  
+    <div class="card">
+      <h3>Produtores com menor intervalo</h3>
+      <ul *ngIf="minIntervals.length">
+        <li *ngFor="let p of minIntervals">
+          {{ p.producer }} – Intervalo: {{ p.interval }} ({{ p.previousWin }} → {{ p.followingWin }})
+        </li>
+      </ul>
+    </div>
+  
+    <div class="card">
+      <h3>Estúdio com mais vitórias</h3>
+      <p *ngIf="topStudio">{{ topStudio.name }} – {{ topStudio.winCount }} vitórias</p>
+    </div>
+  
+    <div class="card">
+      <h3>Ano com mais vencedores</h3>
+      <p *ngIf="topYear">Ano: {{ topYear }}</p>
+      <ul *ngIf="topWinners.length">
+        <li *ngFor="let movie of topWinners">{{ movie.title }}</li>
+      </ul>
+    </div>
+  </section>
+  

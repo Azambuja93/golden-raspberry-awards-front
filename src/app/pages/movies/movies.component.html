@@ -1,0 +1,48 @@
+<section class="movies-section">
+    <h2>Filmes Indicados</h2>
+  
+    <div class="filters">
+      <label>
+        Ano:
+        <input type="number" [ngModel]="filterYear" (ngModelChange)="onYearChange($event)" />
+      </label>
+  
+      <label>
+        Vencedor:
+        <select [ngModel]="filterWinner" (ngModelChange)="onWinnerChange($event)">
+            <option value="">Todos</option>
+            <option value="true">Sim</option>
+            <option value="false">Não</option>
+          </select>          
+          
+      </label>
+    </div>
+  
+    <table>
+      <thead>
+        <tr>
+          <th>Título</th>
+          <th>Ano</th>
+          <th>Estúdios</th>
+          <th>Produtores</th>
+          <th>Vencedor</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let movie of movies">
+          <td><strong>{{ movie.title }}</strong></td>
+          <td>{{ movie.year }}</td>
+          <td>{{ movie.studios.join(', ') }}</td>
+          <td>{{ movie.producers.join(', ') }}</td>
+          <td>{{ movie.winner ? 'Sim' : 'Não' }}</td>
+        </tr>
+      </tbody>
+    </table>
+  
+    <div class="pagination">
+      <button (click)="previousPage()" [disabled]="page === 0">Anterior</button>
+      <span>Página {{ page + 1 }}</span>
+      <button (click)="nextPage()" [disabled]="page + 1 >= totalPages">Próxima</button>
+    </div>
+  </section>
+  

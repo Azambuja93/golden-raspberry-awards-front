@@ -1,0 +1,16 @@
+<section class="producers-section">
+    <h2>Produtores com Maior Intervalo</h2>
+    <ul>
+      <li *ngFor="let p of maxIntervals">
+        {{ p.producer }} – Intervalo: {{ p.interval }} ({{ p.previousWin }} → {{ p.followingWin }})
+      </li>
+    </ul>
+  
+    <h2>Produtores com Menor Intervalo</h2>
+    <ul>
+      <li *ngFor="let p of minIntervals">
+        {{ p.producer }} – Intervalo: {{ p.interval }} ({{ p.previousWin }} → {{ p.followingWin }})
+      </li>
+    </ul>
+  </section>
+  

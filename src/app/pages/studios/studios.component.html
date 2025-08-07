@@ -1,0 +1,19 @@
+<section class="studios-section">
+    <h2>Estúdios com Mais Vitórias</h2>
+  
+    <table>
+      <thead>
+        <tr>
+          <th>Estúdio</th>
+          <th>Total de Vitórias</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let studio of studios">
+          <td>{{ studio.name }}</td>
+          <td>{{ studio.winCount }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+  

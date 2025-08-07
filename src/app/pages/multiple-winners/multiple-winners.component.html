@@ -1,0 +1,19 @@
+<section class="multiple-winners-section">
+    <h2>Anos com Múltiplos Vencedores</h2>
+  
+    <table>
+      <thead>
+        <tr>
+          <th>Ano</th>
+          <th>Total de Vencedores</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let item of years">
+          <td>{{ item.year }}</td>
+          <td>{{ item.winnerCount }}</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+  
